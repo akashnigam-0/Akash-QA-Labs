@@ -37,10 +37,16 @@ const Services = () => {
             return (
               <Card
                 key={service.id}
-                className="group hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border-2 hover:border-emerald-500/50 bg-background/50 backdrop-blur-sm"
+                className="group card-hover-effect border-2 bg-background/50 backdrop-blur-sm relative overflow-hidden"
+                style={{ animationDelay: `${index * 0.1}s` }}
               >
-                <CardHeader className="space-y-4">
-                  <div className="h-14 w-14 rounded-xl bg-emerald-500/10 flex items-center justify-center group-hover:bg-emerald-500/20 transition-colors">
+                {/* Shine effect on hover */}
+                <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none">
+                  <div className="absolute inset-0 bg-gradient-to-r from-transparent via-emerald-500/10 to-transparent animate-shimmer" />
+                </div>
+                
+                <CardHeader className="space-y-4 relative z-10">
+                  <div className="h-14 w-14 rounded-xl bg-emerald-500/10 flex items-center justify-center group-hover:bg-emerald-500/20 transition-all duration-300 group-hover:scale-110 group-hover:rotate-3">
                     <Icon className="h-7 w-7 text-emerald-500" />
                   </div>
                   <CardTitle className="text-xl group-hover:text-emerald-500 transition-colors">
