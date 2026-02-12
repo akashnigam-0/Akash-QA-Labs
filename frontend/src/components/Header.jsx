@@ -36,7 +36,7 @@ const Header = () => {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-background/80 backdrop-blur-md border-b border-border'
+          ? 'bg-background/80 backdrop-blur-xl border-b border-border shadow-lg shadow-emerald-500/5'
           : 'bg-transparent'
       }`}
     >
@@ -45,9 +45,9 @@ const Header = () => {
           {/* Logo */}
           <button
             onClick={() => scrollToSection('hero')}
-            className="text-xl md:text-2xl font-bold text-foreground hover:text-emerald-500 transition-colors"
+            className="text-xl md:text-2xl font-bold text-foreground hover:text-emerald-500 transition-all transform hover:scale-105"
           >
-            Akash <span className="text-emerald-500">QA Labs</span>
+            Akash <span className="gradient-text">QA Labs</span>
           </button>
 
           {/* Desktop Navigation */}
