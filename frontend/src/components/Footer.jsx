@@ -59,12 +59,16 @@ const Footer = () => {
             <h4 className="font-semibold mb-4">Get In Touch</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li>
-                <a href="mailto:akash@qaautomation.com" className="hover:text-emerald-500 transition-colors">
-                  akash@qaautomation.com
+                <a href="mailto:0akashnigam@gmail.com" className="hover:text-emerald-500 transition-colors">
+                  0akashnigam@gmail.com
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/akash-nigam-87a689201/" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-500 transition-colors">
+                  LinkedIn Profile
                 </a>
               </li>
               <li>Response time: 24 hours</li>
-              <li>IST (GMT+5:30)</li>
             </ul>
           </div>
         </div>

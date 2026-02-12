@@ -43,20 +43,14 @@ const Contact = () => {
     {
       icon: Mail,
       label: 'Email',
-      value: 'akash@qaautomation.com',
-      link: 'mailto:akash@qaautomation.com'
+      value: '0akashnigam@gmail.com',
+      link: 'mailto:0akashnigam@gmail.com'
     },
     {
       icon: Linkedin,
       label: 'LinkedIn',
-      value: 'Connect with me',
-      link: '#'
-    },
-    {
-      icon: MessageCircle,
-      label: 'WhatsApp',
-      value: 'Quick chat',
-      link: '#'
+      value: 'Akash Nigam',
+      link: 'https://www.linkedin.com/in/akash-nigam-87a689201/'
     }
   ];
 
@@ -200,7 +194,7 @@ const Contact = () => {
                   <h4 className="font-semibold text-lg mb-2">Quick Response Guaranteed</h4>
                   <p className="text-muted-foreground">
                     I typically respond within 24 hours during business days. For urgent matters, 
-                    please use WhatsApp for faster communication.
+                    please reach out via LinkedIn or email directly.
                   </p>
                 </div>
               </div>
