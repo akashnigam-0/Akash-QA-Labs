@@ -4,7 +4,7 @@ import { Input } from './ui/input';
 import { Textarea } from './ui/textarea';
 import { Badge } from './ui/badge';
 import { Card } from './ui/card';
-import { Mail, Linkedin, MessageCircle, Send, CheckCircle } from 'lucide-react';
+import { Mail, Linkedin, Send, CheckCircle, ArrowRight } from 'lucide-react';
 import { toast } from 'sonner';
 
 const Contact = () => {
@@ -139,7 +139,7 @@ const Contact = () => {
 
               <Button
                 type="submit"
-                className="w-full bg-emerald-600 hover:bg-emerald-700 text-white h-12 text-lg group"
+                className="w-full bg-emerald-600 hover:bg-emerald-700 text-white h-12 text-lg group shadow-lg shadow-emerald-500/25 hover:shadow-emerald-500/40 transition-all"
                 disabled={isSubmitted}
               >
                 {isSubmitted ? (
@@ -151,6 +151,7 @@ const Contact = () => {
                   <>
                     <Send className="mr-2 h-5 w-5" />
                     Request Consultation
+                    <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
                   </>
                 )}
               </Button>
@@ -168,7 +169,9 @@ const Contact = () => {
                   <a
                     key={index}
                     href={method.link}
-                    className="flex items-center space-x-4 p-4 rounded-xl border-2 border-border hover:border-emerald-500/50 bg-background/50 backdrop-blur-sm hover:shadow-lg transition-all duration-300 group"
+                    target={method.label === 'LinkedIn' ? '_blank' : undefined}
+                    rel={method.label === 'LinkedIn' ? 'noopener noreferrer' : undefined}
+                    className="flex items-center space-x-4 p-4 rounded-xl border-2 border-border hover:border-emerald-500/50 bg-background/50 backdrop-blur-sm hover:shadow-lg transition-all duration-300 group card-hover-effect"
                   >
                     <div className="h-12 w-12 rounded-xl bg-emerald-500/10 flex items-center justify-center group-hover:bg-emerald-500/20 transition-colors">
                       <Icon className="h-6 w-6 text-emerald-500" />
